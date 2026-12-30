@@ -40,11 +40,20 @@ demodulation.
  Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION 
 
+<img width="1280" height="468" alt="image" src="https://github.com/user-attachments/assets/e18f53ff-2831-4ac7-afa8-187287ca1a38" />
+
 
 # CALCULATION 
 
+<img width="712" height="1280" alt="image" src="https://github.com/user-attachments/assets/11582e2a-76b9-4150-a26f-4f127260cc40" />
+
+<img width="751" height="1280" alt="image" src="https://github.com/user-attachments/assets/f436f3b7-443c-418f-9cc8-c653d55ba8c7" />
 
 # MODEL GRAPH 
 
+<img width="1280" height="1205" alt="image" src="https://github.com/user-attachments/assets/5c1a327a-55ed-4a58-ba74-025f584204ac" />
+
 
 # RESULT
+
+Thus SSB-SC AM Modulator and Demodulator was generated and simulated successfully using scilab.
